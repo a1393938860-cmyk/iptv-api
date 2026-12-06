@@ -77,4 +77,4 @@ https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u
 #
 # ⚠️ 安全提示：本文件在公开仓库中，下面这行含账号凭据，会随仓库公开；
 #    订阅地址还会被写进 output/log/unmatch.jsonl，该文件每天公开发布在 Release 资产里。
-https://mursor.ottiptv.cc/iptv.m3u?userid=629321307&sign=6763937ce7c888f4427227f84cc72aac68ee1a728f834cb0c5bc303da75d4dfaa2e75af203e70210b9e88f77aa3cbc16968f4705da56edb108a587c66b961f352744c494eec4&auth_token=975911f26300c0ab539b7b8a36608b24
+https://mursor.ottiptv.cc/iptv.m3u?userid=629321307&sign=6763937ce7c888f4427227f84cc72aac68ee1a728f834cb0c5bc303da75d4dfaa2e75af203e70210b9e88f77aa3cbc16968f4705da56edb108a587c66b961f352744c494eec4&auth_token=975911f26300c0ab539b7b8a36608b24 UA=okHttp/Mod-1.5.0.0  
